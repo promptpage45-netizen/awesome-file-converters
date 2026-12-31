@@ -35,6 +35,7 @@
 - **FFmpeg** - Command-line powerhouse
 - **Audacity** - Editor with export options
 - **MediaHuman** - Simple batch converter
+- **[AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor)** - Extracts 192 kbps MP3 audio from videos on Windows 10/11 x64, with batch processing and an optional trim-before-extract editor.
 
 ---
 
